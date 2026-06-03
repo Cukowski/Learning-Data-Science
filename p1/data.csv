@@ -1,0 +1,6 @@
+name,age,city,salary,department
+Alice,23,Berlin,45000.0,IT
+Bob,31,Paris,52000.0,HR
+Charlie,35,Berlin,61000.0,IT
+Diana,29,London,,Marketing
+Ethan,41,Paris,73000.0,IT
